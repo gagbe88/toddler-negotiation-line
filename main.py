@@ -1,6 +1,6 @@
 import os
 
-LINE = "I will eat the broccoli if it is not broccoli, and you have to close your eyes while I eat it, that is the deal."
+LINE = "I will eat the broccoli if it is not broccoli, and you have to close your eyes while I eat it, no peeking."
 
 
 def main() -> None:
